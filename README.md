@@ -17,6 +17,7 @@ A free, independent, monthly online educational initiative for engineering stude
 | `06_Facilitator_Packs_Sessions2-7.docx` | Lesson plans, delivery scripts, worksheets, answer keys, pre/post assessments, references |
 | `07_Facilitator_Packs_Sessions8-12.docx` | Same, for sessions 8–12 |
 | `08_Quiz_Question_Banks_Microsoft_Forms.md` | 24 ready-to-paste Forms quizzes (pre + post for every session) |
+| `17_Participant_Register_Attendance_Quiz_Tracker.xlsx` | Working register (pre-grouped for Vauxhall, ASN, University of Hertfordshire, Suzuki Gujarat), attendance Feb 2026–Jan 2027 with auto totals, quiz score log, genuine-feedback log, founder contribution log, Teams meeting records |
 
 ## The 12-session curriculum
 
